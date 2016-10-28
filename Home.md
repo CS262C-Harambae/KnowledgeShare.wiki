@@ -1,5 +1,5 @@
 
-***Welcome to the Calvin KnowledgeShare wiki!***
+##***Welcome to the Calvin KnowledgeShare wiki!***
 
 Calvin KnowledgeShare is an application for viewing Calvin Student News in a more organized way that can be filtered to the users desired specifications. Rather than being long running texts one would see stories on cards to make the viewing experience easier to understand.
 
@@ -7,13 +7,13 @@ Calvin KnowledgeShare is an application for viewing Calvin Student News in a mor
 
 ##Resources
 
-[User Interface Model](https://github.com/CS262C-Harambae/materials/blob/master/User_Interface_Model__Diagram.pdf)
-
-[Class Diagram](https://github.com/CS262C-Harambae/client/wiki/Class-Diagram)
+[Domain Diagram](https://github.com/CS262C-Harambae/KnowledgeShare/wiki/Domain-Diagram)
 
 [Supplemental Specifications](https://github.com/CS262C-Harambae/client/wiki/Supplemental-Specifications)
 
-[Download the app here](http://www.calvin.edu/~cjn8/?dotcmsredir=1)
+[User Interface Model](https://github.com/CS262C-Harambae/KnowledgeShare/wiki/UI-Diagram)
+
+[Download the current app here](http://www.calvin.edu/~cjn8/?dotcmsredir=1)
 
 
 
