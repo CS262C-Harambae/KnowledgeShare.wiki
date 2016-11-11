@@ -1,1 +1,1 @@
-[Domain Diagram](https://github.com/CS262C-Harambae/materials/StudentNewsApp Domain Model.png)
+[Domain Diagram](https://github.com/CS262C-Harambae/materials/blob/master/StudentNewsApp%20Domain%20Model.png)
