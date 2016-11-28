@@ -1,1 +1,1 @@
-/Users/Karen/Downloads/User Interface Model-4.pdf
+https://github.com/CS262C-Harambae/materials/blob/master/User%20Interface%20Model.pdf
