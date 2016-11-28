@@ -1,1 +1,1 @@
-[UI Diagram](https://github.com/CS262C-Harambae/materials/blob/master/User%20Interface%20Model.pdf)
+/Users/Karen/Downloads/User Interface Model.pdf
