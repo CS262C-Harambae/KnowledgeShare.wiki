@@ -13,6 +13,8 @@ Calvin KnowledgeShare is an application for viewing Calvin Student News in a mor
 
 [User Interface Model](https://github.com/CS262C-Harambae/materials/blob/master/User%20Interface%20Model.pdf)
 
+[Test Report](https://github.com/CS262C-Harambae/materials/blob/master/Test%20Report.pdf)
+
 [Download the current app here](http://www.calvin.edu/~cjn8/?dotcmsredir=1)
 
 
